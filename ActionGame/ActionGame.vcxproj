@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RUN|Win32">
+      <Configuration>RUN</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RUN|x64">
+      <Configuration>RUN</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|Win32">
+      <Configuration>Test</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|x64">
+      <Configuration>Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{68ae8adf-f28f-45ae-90b2-58dd10a1b2f1}</ProjectGuid>
+    <RootNamespace>ActionGame</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='RUN|Win32'">
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='RUN|x64'">
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Test|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <TargetName>Unname Planet</TargetName>
+    <IncludePath>C:\gslib_2021\inc;$(ProjectDir)\Scr;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\gslib_2021\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <TargetName>Unname Planet</TargetName>
+    <IncludePath>C:\gslib_2021\inc;$(ProjectDir)\Scr;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\gslib_2021\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|Win32'">
+    <TargetName>Unname Planet</TargetName>
+    <IncludePath>C:\gslib_2021\inc;$(ProjectDir)\Scr;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\gslib_2021\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <LanguageStandard_C>stdclatest</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;_RELEASE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <LanguageStandard_C>stdclatest</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /Y /E  /I "$(ProjectDir)Assets" "$(TargetDir)Assets"
+del $(TargetDir)*.exp
+del $(TargetDir)*.lib
+del $(TargetDir)*.pdb
+xcopy "$(ProjectDir)\Readme.html" $(TargetDir) /Y</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Test|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;_TEST;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <LanguageStandard_C>stdclatest</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Scr\Action\Action.cpp" />
+    <ClCompile Include="Scr\Action\ActionManager.cpp" />
+    <ClCompile Include="Scr\Action\Punch.cpp" />
+    <ClCompile Include="Scr\Action\Spear.cpp" />
+    <ClCompile Include="Scr\Action\Sword.cpp" />
+    <ClCompile Include="Scr\Actor\Actor.cpp" />
+    <ClCompile Include="Scr\Actor\ActorManager.cpp" />
+    <ClCompile Include="Scr\Actor\ActorSpawner.cpp" />
+    <ClCompile Include="Scr\Actor\Boids\BoidsColor.cpp" />
+    <ClCompile Include="Scr\Actor\Boids\BoidsController.cpp" />
+    <ClCompile Include="Scr\Actor\Boids\BoidsActor.cpp" />
+    <ClCompile Include="Scr\Actor\Boids\BoidsManager.cpp" />
+    <ClCompile Include="Scr\Actor\Character\EnemyHyena.cpp" />
+    <ClCompile Include="Scr\Actor\Character\EnemySmall.cpp" />
+    <ClCompile Include="Scr\Actor\Character\Player.cpp" />
+    <ClCompile Include="Scr\Actor\Enemy.cpp" />
+    <ClCompile Include="Scr\Actor\Goal.cpp" />
+    <ClCompile Include="Scr\Audio\AudioSetting.cpp" />
+    <ClCompile Include="Scr\Camera\Camera.cpp" />
+    <ClCompile Include="Scr\Camera\CameraRotateAround.cpp" />
+    <ClCompile Include="Scr\Collision\AttackBoneCollider.cpp" />
+    <ClCompile Include="Scr\Collision\AttackCollider.cpp" />
+    <ClCompile Include="Scr\Collision\AttackColliderInBoids.cpp" />
+    <ClCompile Include="Scr\Collision\BoundingSpher.cpp" />
+    <ClCompile Include="Scr\Collision\SeveralSphere.cpp" />
+    <ClCompile Include="Scr\Config.cpp" />
+    <ClCompile Include="Scr\GameData.cpp" />
+    <ClCompile Include="Scr\GameManager.cpp" />
+    <ClCompile Include="Scr\InputController.cpp" />
+    <ClCompile Include="Scr\InputManager.cpp" />
+    <ClCompile Include="Scr\main.cpp" />
+    <ClCompile Include="Scr\Rendering\AnimatedMesh.cpp" />
+    <ClCompile Include="Scr\Rendering\CommonShaderParams.cpp" />
+    <ClCompile Include="Scr\Rendering\Effect.cpp" />
+    <ClCompile Include="Scr\Rendering\Field.cpp" />
+    <ClCompile Include="Scr\Rendering\Fog.cpp" />
+    <ClCompile Include="Scr\Rendering\InstancingManager.cpp" />
+    <ClCompile Include="Scr\Rendering\Light.cpp" />
+    <ClCompile Include="Scr\Rendering\SimpleLight.cpp" />
+    <ClCompile Include="Scr\Scene\AsyncLoadScene.cpp" />
+    <ClCompile Include="Scr\Scene\AsyncSceneManager.cpp" />
+    <ClCompile Include="Scr\Scene\IAsyncScene.cpp" />
+    <ClCompile Include="Scr\Scene\PlayScene.cpp" />
+    <ClCompile Include="Scr\Scene\ResultScene.cpp" />
+    <ClCompile Include="Scr\Scene\TitleScene.cpp" />
+    <ClCompile Include="Scr\TextLoader\TextLoadManager.cpp" />
+    <ClCompile Include="Scr\TimeManager.cpp" />
+    <ClCompile Include="Scr\Tween\Tween.cpp" />
+    <ClCompile Include="Scr\Tween\TweenUnit.cpp" />
+    <ClCompile Include="Scr\Tween\ValueUnit.cpp" />
+    <ClCompile Include="Scr\Tween\Vector2Unit.cpp" />
+    <ClCompile Include="Scr\Tween\Vector3Unit.cpp" />
+    <ClCompile Include="Scr\UI\PlayerHP.cpp" />
+    <ClCompile Include="Scr\UI\PlaySeceneUI.cpp" />
+    <ClCompile Include="Scr\UI\ResultSlider.cpp" />
+    <ClCompile Include="Scr\UI\Score.cpp" />
+    <ClCompile Include="Scr\UI\Slider.cpp" />
+    <ClCompile Include="Scr\UI\SoukouMinchoText.cpp" />
+    <ClCompile Include="Scr\UI\StringTexture.cpp" />
+    <ClCompile Include="Scr\UI\UI.cpp" />
+    <ClCompile Include="Scr\UI\UIManager.cpp" />
+    <ClCompile Include="Scr\UI\WeaponIcon.cpp" />
+    <ClCompile Include="Scr\Weapon\Weapon.cpp" />
+    <ClCompile Include="Scr\Weapon\WeaponSpear.cpp" />
+    <ClCompile Include="Scr\Weapon\WeaponSword.cpp" />
+    <ClCompile Include="Scr\World\World.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Scr\Actor\Boids\BoidsColor.h" />
+    <ClInclude Include="Scr\Actor\pActor.h" />
+    <ClInclude Include="Scr\Action\Action.h" />
+    <ClInclude Include="Scr\Action\ActionManager.h" />
+    <ClInclude Include="Scr\Action\Punch.h" />
+    <ClInclude Include="Scr\Action\Spear.h" />
+    <ClInclude Include="Scr\Action\Sword.h" />
+    <ClInclude Include="Scr\Actor\Actor.h" />
+    <ClInclude Include="Scr\Actor\ActorInclude.h" />
+    <ClInclude Include="Scr\Actor\ActorManager.h" />
+    <ClInclude Include="Scr\Actor\ActorSpawner.h" />
+    <ClInclude Include="Scr\Actor\Boids\BoidsController.h" />
+    <ClInclude Include="Scr\Actor\Boids\BoidsActor.h" />
+    <ClInclude Include="Scr\Actor\Boids\BoidsManager.h" />
+    <ClInclude Include="Scr\Actor\Character\EnemyHyena.h" />
+    <ClInclude Include="Scr\Actor\Character\EnemySmall.h" />
+    <ClInclude Include="Scr\Actor\Character\Player.h" />
+    <ClInclude Include="Scr\Actor\Character\PlayerAnimation.h" />
+    <ClInclude Include="Scr\Actor\Enemy.h" />
+    <ClInclude Include="Scr\Actor\Goal.h" />
+    <ClInclude Include="Scr\Assets.h" />
+    <ClInclude Include="Scr\Audio\AudioSetting.h" />
+    <ClInclude Include="Scr\Camera\Camera.h" />
+    <ClInclude Include="Scr\Camera\CameraRotateAround.h" />
+    <ClInclude Include="Scr\Collision\AttackBoneCollider.h" />
+    <ClInclude Include="Scr\Collision\AttackCollider.h" />
+    <ClInclude Include="Scr\Collision\AttackColliderInBoids.h" />
+    <ClInclude Include="Scr\Collision\BoundingSpher.h" />
+    <ClInclude Include="Scr\Collision\Line.h" />
+    <ClInclude Include="Scr\Collision\Ray.h" />
+    <ClInclude Include="Scr\Collision\SeveralSphere.h" />
+    <ClInclude Include="Scr\Config.h" />
+    <ClInclude Include="Scr\GameData.h" />
+    <ClInclude Include="Scr\GameManager.h" />
+    <ClInclude Include="Scr\InputController.h" />
+    <ClInclude Include="Scr\InputManager.h" />
+    <ClInclude Include="Scr\Rendering\AnimatedMesh.h" />
+    <ClInclude Include="Scr\Rendering\AnimationEvent.h" />
+    <ClInclude Include="Scr\Rendering\CommonShaderParams.h" />
+    <ClInclude Include="Scr\Rendering\Effect.h" />
+    <ClInclude Include="Scr\Rendering\Field.h" />
+    <ClInclude Include="Scr\Rendering\Fog.h" />
+    <ClInclude Include="Scr\Rendering\InstancingData.h" />
+    <ClInclude Include="Scr\Rendering\InstancingManager.h" />
+    <ClInclude Include="Scr\Rendering\Light.h" />
+    <ClInclude Include="Scr\Rendering\SimpleLight.h" />
+    <ClInclude Include="Scr\Scene\AsyncLoadScene.h" />
+    <ClInclude Include="Scr\Scene\AsyncSceneManager.h" />
+    <ClInclude Include="Scr\Scene\IAsyncScene.h" />
+    <ClInclude Include="Scr\Scene\PlayScene.h" />
+    <ClInclude Include="Scr\Scene\ResultScene.h" />
+    <ClInclude Include="Scr\Scene\TitleScene.h" />
+    <ClInclude Include="Scr\TextLoader\TextLoadManager.h" />
+    <ClInclude Include="Scr\TimeManager.h" />
+    <ClInclude Include="Scr\Tween\Tween.h" />
+    <ClInclude Include="Scr\Tween\TweenUnit.h" />
+    <ClInclude Include="Scr\Tween\ValueUnit.h" />
+    <ClInclude Include="Scr\Tween\Vector2Unit.h" />
+    <ClInclude Include="Scr\Tween\Vector3Unit.h" />
+    <ClInclude Include="Scr\UI\PlayerHP.h" />
+    <ClInclude Include="Scr\UI\PlaySeceneUI.h" />
+    <ClInclude Include="Scr\UI\ResultSlider.h" />
+    <ClInclude Include="Scr\UI\Score.h" />
+    <ClInclude Include="Scr\UI\Slider.h" />
+    <ClInclude Include="Scr\UI\SoukouMinchoText.h" />
+    <ClInclude Include="Scr\UI\StringTexture.h" />
+    <ClInclude Include="Scr\UI\UI.h" />
+    <ClInclude Include="Scr\UI\UIManager.h" />
+    <ClInclude Include="Scr\UI\WeaponIcon.h" />
+    <ClInclude Include="Scr\Weapon\Weapon.h" />
+    <ClInclude Include="Scr\Weapon\WeaponSpear.h" />
+    <ClInclude Include="Scr\Weapon\WeaponSword.h" />
+    <ClInclude Include="Scr\World\IWorld.h" />
+    <ClInclude Include="Scr\World\World.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\AssetsPath.csv" />
+    <None Include="Readme.html" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
